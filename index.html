@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bagan Keluargaku</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ffe0ec, #d9efff);
+    text-align: center;
+    color: #444;
+}
+
+header {
+    background: #ff91b8;
+    color: white;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+.container {
+    padding: 30px 15px;
+}
+
+.tree {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.parents, .children {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    width: 220px;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px #0002;
+    border: 3px solid #ffb6ce;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.icon {
+    font-size: 55px;
+}
+
+.card h2 {
+    color: #ed6b9b;
+    margin: 10px 0;
+}
+
+.japanese {
+    font-size: 20px;
+    font-weight: bold;
+    color: #555;
+}
+
+.meaning {
+    color: #888;
+    font-size: 14px;
+}
+
+.connector {
+    width: 3px;
+    height: 35px;
+    background: #ed83a9;
+}
+
+.children .card {
+    border-color: #8ecdf5;
+}
+
+.children .card h2 {
+    color: #50a8d8;
+}
+
+footer {
+    background: #ff91b8;
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    .card {
+        width: 90%;
+        max-width: 280px;
+    }
+
+    .parents, .children {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌸 私の家族 🌸</h1>
+    <p>Watashi no Kazoku - Keluargaku</p>
+    <p>家族は五人です。</p>
+    <p>Kazoku wa gonin desu.</p>
+    <p>Keluarga saya berjumlah lima orang.</p>
+</header>
+
+<div class="container">
+
+    <h2>🌳 家族の紹介 🌳</h2>
+    <p>Perkenalan Anggota Keluarga</p>
+
+    <div class="tree">
+
+        <!-- AYAH DAN IBU -->
+        <div class="parents">
+
+            <div class="card">
+                <div class="icon">👨</div>
+                <h2>父</h2>
+                <p class="meaning">Chichi - Ayah</p>
+                <p class="japanese">優しくて、働き者です。</p>
+                <p class="meaning">
+                    Yasashikute, hatarakimono desu.
+                </p>
+                <p>Baik hati dan rajin bekerja.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">👩</div>
+                <h2>母</h2>
+                <p class="meaning">Haha - Ibu</p>
+                <p class="japanese">親切で、料理が上手です。</p>
+                <p class="meaning">
+                    Shinsetsu de, ryouri ga jouzu desu.
+                </p>
+                <p>Baik hati dan pandai memasak.</p>
+            </div>
+
+        </div>
+
+        <div class="connector"></div>
+
+        <!-- ANAK-ANAK -->
+        <div class="children">
+
+            <div class="card">
+                <div class="icon">👧</div>
+                <h2>姉</h2>
+                <p class="meaning">Ane - Kakak perempuan</p>
+                <p class="japanese">明るくて、頭がいいです。</p>
+                <p class="meaning">
+                    Akarukute, atama ga ii desu.
+                </p>
+                <p>Ceria dan pintar.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🙋‍♀️</div>
+                <h2>私</h2>
+                <p class="meaning">Watashi - Saya</p>
+                <p class="japanese">優しくて、元気です。</p>
+                <p class="meaning">
+                    Yasashikute, genki desu.
+                </p>
+                <p>Baik hati dan bersemangat.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">👧</div>
+                <h2>妹</h2>
+                <p class="meaning">Imouto - Adik perempuan</p>
+                <p class="japanese">かわいくて、元気です。</p>
+                <p class="meaning">
+                    Kawaikute, genki desu.
+                </p>
+                <p>Lucu dan aktif.</p>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <h3>🌷 私の家族が大好きです 🌷</h3>
+    <p>Watashi no kazoku ga daisuki desu.</p>
+    <p>Saya sangat menyayangi keluarga saya.</p>
+</footer>
+
+</body>
+</html>
